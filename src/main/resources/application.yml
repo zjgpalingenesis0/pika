@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: pika-backend
+  profiles:
+    active: local
